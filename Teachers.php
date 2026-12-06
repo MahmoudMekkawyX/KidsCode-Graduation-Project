@@ -23,11 +23,11 @@
                 <div class="col-md-6 col-sm-6 text-center">
                     <div class="top-icon info-item">
                         <i class="fas fa-phone"></i>
-                        <div class="info-item">+62 7144 3300</div>
+                        <div class="info-item">+20 110 4260537</div>
                     </div>
                     <div class="top-icon info-item">
                         <i class="fas fa-envelope"></i>
-                        <div class="info-item"><a href="mailto:support@kids.com">support@kids.com</a></div>
+                        <div class="info-item"><a href="mailto:MahmoudMekkawy32@gmail.com">MahmoudMekkawy32@gmail.com</a></div>
                     </div>
                 </div>
                 <div class="col-md-6 col-sm-6 text-center d-none d-sm-inline-block">
@@ -247,7 +247,7 @@ $conn->close();
                                     <div class="info-icon">
                                         <span class="fa fa-envelope"></span>
                                     </div>
-                                    <div class="info-text">support@kids.com</div>
+                                    <div class="info-text">MahmoudMekkawy32@gmail.com</div>
                                 </li>
                                 
                             </ul>
